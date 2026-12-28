@@ -15,7 +15,7 @@ Windows "kişisel bilgisayarınızı korudu" uyarısı verirse: **Ek bilgi → Y
 - Son denemelere göre en zayıf dersi gösterir
 - Veriler yalnızca kendi bilgisayarında kalır; yedek alınabilir
 - Kayan hesap makinesi, YKS takvimi ve geri sayım
-- Üniversite arama (başarı sırası; gayriresmî derleme: github.com/silauygun/yok-atlas-project, kaynak YÖK Atlas) ve hedef net karşılaştırma
+- Üniversite arama, hedef ekleme, atanma ihtimali hesaplama
 
 ## English
 
