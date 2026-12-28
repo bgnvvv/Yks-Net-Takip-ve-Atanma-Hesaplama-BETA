@@ -1,6 +1,6 @@
 //go:build windows
 
-// Net Takip başlatıcısı: sayfayı %APPDATA%\NetTakip içine yazar ve açar.
+
 package main
 
 import (
@@ -13,7 +13,6 @@ import (
 	"unsafe"
 )
 
-//go:embed index.html
 var page []byte
 
 func main() {
