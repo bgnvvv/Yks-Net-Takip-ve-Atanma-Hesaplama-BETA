@@ -1,13 +1,16 @@
 # Yks Net Takip!!
+⚠️Uygulama Halen Geliştirilme Aşamasındadır.⚠️
 
 YKS deneme netlerini takip etme uygulaması (TYT, AYT Sayısal, AYT Eşit Ağırlık, AYT Sözel, YDT).
 
-## Nasıl çalıştırılır?
-
+## Nasıl İndirilir ⬇️?
 [Windows İçin İndir](https://github.com/bgnvvv/Yks-Net-Takip-ve-Atanma-Hesaplama-BETA/releases/tag/latest)
+
+## Nasıl çalıştırılır ⚙️?
+
 **`Yks Net Takip!!.exe` dosyasına çift tıkla.** Kurulum gerekmez.
 
-Windows "kişisel bilgisayarınızı korudu" uyarısı verirse: **Ek bilgi → Yine de çalıştır**.
+Windows "kişisel bilgisayarınızı korudu" uyarısı verirse:**Ek bilgi → Yine de çalıştır**. (Program imzasız olduğu için bu uyarıyı veriyor)
 
 ## Özellikler
 
@@ -22,10 +25,10 @@ Windows "kişisel bilgisayarınızı korudu" uyarısı verirse: **Ek bilgi → Y
 
 A mock exam score tracker for Turkey's university entrance exam (YKS). Double-click `Yks Net Takip!!.exe` to run it on Windows.
 
-## Geliştiriciler için
+## Geliştiriciler için 🛠️
 
 Kaynak kod `kaynak` klasöründedir.
 
-## Lisans
+## Lisans 📃
 
 MIT
