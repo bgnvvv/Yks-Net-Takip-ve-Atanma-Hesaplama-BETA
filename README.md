@@ -4,6 +4,7 @@ YKS deneme netlerini takip etme uygulaması (TYT, AYT Sayısal, AYT Eşit Ağır
 
 ## Nasıl çalıştırılır?
 
+[Windows İçin İndir](https://github.com/bgnvvv/Yks-Net-Takip-ve-Atanma-Hesaplama-BETA/releases/tag/latest)
 **`Yks Net Takip!!.exe` dosyasına çift tıkla.** Kurulum gerekmez.
 
 Windows "kişisel bilgisayarınızı korudu" uyarısı verirse: **Ek bilgi → Yine de çalıştır**.
