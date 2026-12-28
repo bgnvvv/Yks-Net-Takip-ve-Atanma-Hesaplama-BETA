@@ -10,7 +10,7 @@ YKS deneme netlerini takip etme uygulaması (TYT, AYT Sayısal, AYT Eşit Ağır
 
 **`Yks Net Takip!!.exe` dosyasına çift tıkla.** Kurulum gerekmez.
 
-Windows "kişisel bilgisayarınızı korudu" uyarısı verirse:**Ek bilgi → Yine de çalıştır**. (Program imzasız olduğu için bu uyarıyı veriyor)
+Windows "kişisel bilgisayarınızı korudu" uyarısı verirse: **Ek bilgi → Yine de çalıştır**. (Program imzasız olduğu için bu uyarıyı veriyor)
 
 ## Özellikler
 
