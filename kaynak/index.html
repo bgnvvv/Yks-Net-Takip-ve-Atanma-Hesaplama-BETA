@@ -302,7 +302,7 @@ function search() {
 try { $("myRank").value = localStorage.getItem(RKEY) || ""; } catch (e) {}
 for (const id of ["q", "qType", "myRank"]) $(id).oninput = search;
 
-// ÖSYM 2027 takvimi. Sonraki yıllar açıklanınca buraya eklenir.
+
 const YKS = {2027: {apply: "4 Şubat – 2 Mart 2027", late: "16 – 18 Mart 2027", exam: "19 – 20 Haziran 2027", result: "21 Temmuz 2027", start: new Date(2027, 5, 19), end: new Date(2027, 5, 21)}};
 function calendar() {
   const now = new Date(); let first = now.getFullYear();
