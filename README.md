@@ -4,7 +4,7 @@
 YKS deneme netlerini takip etme uygulaması (TYT, AYT Sayısal, AYT Eşit Ağırlık, AYT Sözel, YDT).
 
 ## Nasıl İndirilir ⬇️?
-[Windows İçin İndir](https://github.com/bgnvvv/Yks-Net-Takip-ve-Atanma-Hesaplama-BETA/releases/tag/latest)
+[Windows İçin İndir](https://github.com/bgnvvv/Yks-Net-Takip-ve-Atanma-Hesaplama-BETA/releases/tag/v1.0.1)
 
 ## Nasıl çalıştırılır ⚙️?
 
